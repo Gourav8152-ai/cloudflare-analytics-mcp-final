@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "cloudflare-analytics": {
+      "command": "C:\\Users\\vishn\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+      "args": [
+        "C:\\Users\\vishn\\OneDrive\\Desktop\\Internship\\miletech\\cloudflare_analytics_mcp.py"
+      ]
+    }
+  }
+}

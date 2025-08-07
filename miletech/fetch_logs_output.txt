@@ -1,0 +1,114 @@
+=== Cloudflare Worker Log Fetcher (GraphQL) ===
+Existing table columns: ['timestamp', 'script_name', 'status', 'requests', 'errors', 'subrequests', 'cpu_time_p50', 'cpu_time_p99', 'created_at']
+Creating new worker_logs table...
+Error initializing database: Catalog Error: Table with name "worker_logs" already exists!
+ Failed to initialize DB: Catalog Error: Table with name "worker_logs" already exists!
+=== Cloudflare Worker Log Fetcher (GraphQL) ===
+Existing table columns: ['timestamp', 'script_name', 'status', 'requests', 'errors', 'subrequests', 'cpu_time_p50', 'cpu_time_p99', 'created_at']
+Creating new worker_logs table...
+Error initializing database: Catalog Error: Table with name "worker_logs" already exists!
+ Failed to initialize DB: Catalog Error: Table with name "worker_logs" already exists!
+=== Cloudflare Worker Log Fetcher (GraphQL) ===
+Existing table columns: ['timestamp', 'script_name', 'status', 'requests', 'errors', 'subrequests', 'cpu_time_p50', 'cpu_time_p99', 'created_at']
+Creating new worker_logs table...
+Error initializing database: Catalog Error: Table with name "worker_logs" already exists!
+ Failed to initialize DB: Catalog Error: Table with name "worker_logs" already exists!
+=== Cloudflare Worker Log Fetcher (GraphQL) ===
+Existing table columns: ['timestamp', 'script_name', 'status', 'requests', 'errors', 'subrequests', 'cpu_time_p50', 'cpu_time_p99', 'created_at']
+Creating new worker_logs table...
+Error initializing database: Catalog Error: Table with name "worker_logs" already exists!
+ Failed to initialize DB: Catalog Error: Table with name "worker_logs" already exists!
+=== Cloudflare Worker Log Fetcher (GraphQL) ===
+Existing table columns: ['timestamp', 'script_name', 'status', 'requests', 'errors', 'subrequests', 'cpu_time_p50', 'cpu_time_p99', 'created_at']
+Creating new worker_logs table...
+Error initializing database: Catalog Error: Table with name "worker_logs" already exists!
+ Failed to initialize DB: Catalog Error: Table with name "worker_logs" already exists!
+=== Cloudflare Worker Log Fetcher (GraphQL) ===
+Existing table columns: ['timestamp', 'script_name', 'status', 'requests', 'errors', 'subrequests', 'cpu_time_p50', 'cpu_time_p99', 'created_at']
+Creating new worker_logs table...
+Error initializing database: Catalog Error: Table with name "worker_logs" already exists!
+ Failed to initialize DB: Catalog Error: Table with name "worker_logs" already exists!
+=== Cloudflare Worker Log Fetcher (GraphQL) ===
+Existing table columns: ['timestamp', 'script_name', 'status', 'requests', 'errors', 'subrequests', 'cpu_time_p50', 'cpu_time_p99', 'created_at']
+Creating new worker_logs table...
+Error initializing database: Catalog Error: Table with name "worker_logs" already exists!
+ Failed to initialize DB: Catalog Error: Table with name "worker_logs" already exists!
+=== Cloudflare Worker Log Fetcher (GraphQL) ===
+Existing table columns: ['timestamp', 'script_name', 'status', 'requests', 'errors', 'subrequests', 'cpu_time_p50', 'cpu_time_p99', 'created_at']
+Creating new worker_logs table...
+Error initializing database: Catalog Error: Table with name "worker_logs" already exists!
+ Failed to initialize DB: Catalog Error: Table with name "worker_logs" already exists!
+=== Cloudflare Worker Log Fetcher (GraphQL) ===
+Existing table columns: ['timestamp', 'script_name', 'status', 'requests', 'errors', 'subrequests', 'cpu_time_p50', 'cpu_time_p99', 'created_at']
+Creating new worker_logs table...
+Error initializing database: Catalog Error: Table with name "worker_logs" already exists!
+ Failed to initialize DB: Catalog Error: Table with name "worker_logs" already exists!
+=== Cloudflare Worker Log Fetcher (GraphQL) ===
+Existing table columns: ['timestamp', 'script_name', 'status', 'requests', 'errors', 'subrequests', 'cpu_time_p50', 'cpu_time_p99', 'created_at']
+Creating new worker_logs table...
+Error initializing database: Catalog Error: Table with name "worker_logs" already exists!
+ Failed to initialize DB: Catalog Error: Table with name "worker_logs" already exists!
+=== Cloudflare Worker Log Fetcher (GraphQL) ===
+Existing table columns: ['timestamp', 'script_name', 'status', 'requests', 'errors', 'subrequests', 'cpu_time_p50', 'cpu_time_p99', 'created_at']
+ Database schema is up to date
+ Initialized DB
+Traceback (most recent call last):
+  File "C:\Users\vishn\OneDrive\Desktop\Internship\miletech\fetch_logs.py", line 168, in <module>
+    main()
+  File "C:\Users\vishn\OneDrive\Desktop\Internship\miletech\fetch_logs.py", line 141, in main
+    graphql_data = fetch_graphql_data()
+                   ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vishn\OneDrive\Desktop\Internship\miletech\fetch_logs.py", line 54, in fetch_graphql_data
+    print("\n\u2192 Fetching logs from Cloudflare GraphQL...")
+  File "C:\Users\vishn\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 2: character maps to <undefined>
+=== Cloudflare Worker Log Fetcher (GraphQL) ===
+Existing table columns: ['timestamp', 'script_name', 'status', 'requests', 'errors', 'subrequests', 'cpu_time_p50', 'cpu_time_p99', 'created_at']
+ Database schema is up to date
+ Initialized DB
+Traceback (most recent call last):
+  File "C:\Users\vishn\OneDrive\Desktop\Internship\miletech\fetch_logs.py", line 168, in <module>
+    main()
+  File "C:\Users\vishn\OneDrive\Desktop\Internship\miletech\fetch_logs.py", line 141, in main
+    graphql_data = fetch_graphql_data()
+                   ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vishn\OneDrive\Desktop\Internship\miletech\fetch_logs.py", line 54, in fetch_graphql_data
+    print("\n\u2192 Fetching logs from Cloudflare GraphQL...")
+  File "C:\Users\vishn\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 2: character maps to <undefined>
+=== Cloudflare Worker Log Fetcher (GraphQL) ===
+Existing table columns: ['timestamp', 'script_name', 'status', 'requests', 'errors', 'subrequests', 'cpu_time_p50', 'cpu_time_p99', 'created_at']
+ Database schema is up to date
+ Initialized DB
+Traceback (most recent call last):
+  File "C:\Users\vishn\OneDrive\Desktop\Internship\miletech\fetch_logs.py", line 168, in <module>
+    main()
+  File "C:\Users\vishn\OneDrive\Desktop\Internship\miletech\fetch_logs.py", line 141, in main
+    graphql_data = fetch_graphql_data()
+                   ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vishn\OneDrive\Desktop\Internship\miletech\fetch_logs.py", line 54, in fetch_graphql_data
+    print("\n\u2192 Fetching logs from Cloudflare GraphQL...")
+  File "C:\Users\vishn\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 2: character maps to <undefined>
+=== Cloudflare Worker Log Fetcher (GraphQL) ===
+Existing table columns: ['timestamp', 'script_name', 'status', 'requests', 'errors', 'subrequests', 'cpu_time_p50', 'cpu_time_p99', 'created_at']
+ Database schema is up to date
+ Initialized DB
+Traceback (most recent call last):
+  File "C:\Users\vishn\OneDrive\Desktop\Internship\miletech\fetch_logs.py", line 168, in <module>
+    main()
+  File "C:\Users\vishn\OneDrive\Desktop\Internship\miletech\fetch_logs.py", line 141, in main
+    graphql_data = fetch_graphql_data()
+                   ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vishn\OneDrive\Desktop\Internship\miletech\fetch_logs.py", line 54, in fetch_graphql_data
+    print("\n\u2192 Fetching logs from Cloudflare GraphQL...")
+  File "C:\Users\vishn\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 2: character maps to <undefined>
